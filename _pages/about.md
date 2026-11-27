@@ -17,7 +17,7 @@ It's been a fun road to get here. I started with text summarization: during my P
 
 I'm passionate about foundation model training, and I love digging into what it takes to make large models stronger. Lately, I've also been really excited about what AI can do for games, from smarter, more lively characters to entirely new ways to build them. 🎮
 
-Off the clock, you'll find me traveling, dancing K-pop, or watching movies. I'm also a big board game fan, especially murder mystery games, which is basically reasoning research with better snacks. 🕵️
+Outside of work, I have a lot of things I love doing, like traveling and K-pop dance. What I enjoy most is exploring and trying new, fun things, whether it's a city I've never been to, a restaurant I've never tried, or just wondering what AI could bring into our everyday lives. ✨
 
 Education Experience
 ======
