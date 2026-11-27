@@ -15,7 +15,7 @@ Right now I'm a Member of Technical Staff at Microsoft's MAI Superintelligence L
 
 It's been a fun road to get here. I started with text summarization: during my Ph.D. at UBC, advised by Prof. Giuseppe Carenini, I studied how discourse structure can help neural summarizers, and later brought summarization into production at Microsoft Azure, where I got to see how research turns into products people actually use. From there I moved into efficiency, working on KV cache compression (PyramidKV, HeadKV, R-KV) so LLMs can run with far less memory, and I was lucky to work with wonderful interns and collaborators along the way. Then I started working on LLM post-training, where I got hands-on experience running large-scale training of models that excel at coding.
 
-What keeps me curious: how models can reason and act efficiently, generalize to new situations, and still do what people actually mean.
+I'm passionate about foundation model training, and I love digging into what it takes to make large models stronger. Lately, I've also been really excited about what AI can do for games, from smarter, more lively characters to entirely new ways to build them. 🎮
 
 Off the clock, you'll find me traveling, dancing K-pop, or watching movies. I'm also a big board game fan, especially murder mystery games, which is basically reasoning research with better snacks. 🕵️
 
