@@ -27,10 +27,11 @@ Education Experience
 
 Work Experience
 ======
-**Senior Researcher**, CoreAI at Microsoft (2024.9-Now)\\
-**Researcher**, Azure AI at Microsoft (2023.6-Now)\\
-**Research Intern**, Azure AI at Microsoft (2022.6-2023.5)\\
-**Research Intern**, Semantic Scholar at AI2 (2021.5-2021.11)\\
+**Member of Technical Staff**, MAI Superintelligence Lab, Microsoft (2026.2-Now)\\
+**Senior Researcher**, Microsoft Azure Cognitive Service (2024.9-2026.2)\\
+**Researcher**, Microsoft Azure Cognitive Service (2023.6-2024.8)\\
+**Research Intern**, Microsoft Azure Cognitive Service (2022.6-2023.5)\\
+**Research Intern**, Allen Institute for AI (AI2) (2021.6-2021.12)\\
 **Teaching Assistant** (CPSC221), University of British Columbia (2017-2018)\\
 **Teaching Assistant** (CSC236,MAT136, etc.), University of Toronto (2016-2017)
 
@@ -44,6 +45,16 @@ Organizer: Newsumm at EMNLP 2023/2025
 
 News
 ======
+
+- __Feb 2026__: Joined the MAI Superintelligence Lab at Microsoft as a Member of Technical Staff.
+
+- __Jan 2026__: Our paper SwiReasoning: Switch-Thinking in Latent and Explicit for Pareto-Superior Reasoning LLMs is accepted at ICLR 2026!
+
+- __Sept 2025__: Our paper R-KV: Redundancy-aware KV Cache Compression for Reasoning Models is accepted at NeurIPS 2025!
+
+- __July 2025__: Our paper PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling is accepted at COLM 2025!
+
+- __Jan 2025__: Our paper Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning (HeadKV) is accepted at ICLR 2025!
 
 - __July 13, 2023__: Orally present the paper [Entity-based SpanCopy for Abstractive Summarization to Improve the Factual Consistency](https://arxiv.org/abs/2209.03479) at [CODI](https://sites.google.com/view/codi-2023/home?authuser=0).
 
