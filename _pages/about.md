@@ -9,11 +9,11 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Hi, I'm Wen! 👋 I'm a researcher who likes making language models better, faster, and more useful.
+Hi, I'm Wen! 👋
 
 Right now I'm a Member of Technical Staff at Microsoft's MAI Superintelligence Lab, working on the large-scale post-training of the MAI-Code models. I'm so excited to be building these models from the ground up, and to see them help so many developers on GitHub Copilot! 🚀
 
-It's been a fun road to get here. I started with text summarization: during my Ph.D. at UBC, advised by Prof. Giuseppe Carenini, I studied how discourse structure can help neural summarizers, and later brought summarization into production at Microsoft Azure, where I got to see how research turns into products people actually use. From there I moved into efficiency, working on KV cache compression (PyramidKV, HeadKV, R-KV) so LLMs can run with far less memory, and I was lucky to work with wonderful interns and collaborators along the way. Then I started working on LLM post-training, where I got hands-on experience running large-scale training of models that excel at coding.
+It's been a fun road to get here. I started with text summarization: during my Ph.D. at UBC, advised by Prof. Giuseppe Carenini, I studied how discourse structure can help neural summarizers, and later brought summarization into production at Microsoft Azure, where I got to see how research turns into products people actually use. From there I moved into efficiency, working on KV cache compression (PyramidKV, HeadKV, R-KV) so LLMs can run with far less memory. Then I started working on LLM post-training, where I got hands-on experience running large-scale training of models that excel at coding.
 
 I'm passionate about foundation model training, and I love digging into what it takes to make large models stronger. Lately, I've also been really excited about what AI can do for games, from smarter, more lively characters to entirely new ways to build them. 🎮
 
