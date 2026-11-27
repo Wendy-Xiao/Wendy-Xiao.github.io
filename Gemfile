@@ -26,6 +26,7 @@ group :jekyll_plugins do
   # gem "jekyll-scholar"
     # gem 'jekyll'
     gem 'jekyll'
+    gem 'sass-embedded', '~> 1.77.0'
     gem 'jekyll-archives'
     gem 'jekyll-diagrams'
     gem 'jekyll-email-protect'
