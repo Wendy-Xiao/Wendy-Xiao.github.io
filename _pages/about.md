@@ -9,15 +9,15 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Welcome to my page! At present, I am a a Senior Researcher at Microsoft Azure AI, where I focus on making large language models faster, more efficient, and more capable at reasoning and coding. My research spans efficient inference, efficient reasoning, code generation, and agent evaluation and training—including work on swe-agent, where I explore how reasoning models can be evaluated and improved through interactive, real-world tasks.
+Hi, I'm Wen! 👋 I'm a researcher who likes making language models better, faster, and more useful.
 
-Before focusing on reasoning and efficiency, I worked extensively on text summarization, developing both research and production systems that power Azure AI products. These include compliant abstractive summarization models and open-source implementations that bridge scientific research and scalable deployment.
+Right now I'm a Member of Technical Staff at Microsoft's MAI Superintelligence Lab, working on the large-scale post-training of the MAI-Code models. I'm so excited to be building these models from the ground up, and to see them help so many developers on GitHub Copilot! 🚀
 
-I also have deep experience in training and aligning LLMs, including supervised fine-tuning (SFT), direct preference optimization (DPO), and reinforcement learning (RL). Broadly, I’m interested in how models can reason and act efficiently, generalize to new domains, and align with human intent without sacrificing scalability or interpretability.
+It's been a fun road to get here. I started with text summarization: during my Ph.D. at UBC, advised by Prof. Giuseppe Carenini, I studied how discourse structure can help neural summarizers, and later brought summarization into production at Microsoft Azure, where I got to see how research turns into products people actually use. From there I moved into efficiency, working on KV cache compression (PyramidKV, HeadKV, R-KV) so LLMs can run with far less memory, and I was lucky to work with wonderful interns and collaborators along the way. Then I started working on LLM post-training, where I got hands-on experience running large-scale training of models that excel at coding.
 
-I earned my Ph.D. in Computer Science from the University of British Columbia in 2023, advised by Prof. Giuseppe Carenini, where I explored text summarization and discourse analysis. Before that, I completed my Master’s at UBC and my Bachelor’s at the University of Toronto.
+What keeps me curious: how models can reason and act efficiently, generalize to new situations, and still do what people actually mean.
 
-Outside of research, I enjoy traveling, K-pop dance, and movies. I’m also an avid board game player, especially murder mystery games that test logic and creativity—just like the reasoning I study in AI.
+Off the clock, you'll find me traveling, dancing K-pop, or watching movies. I'm also a big board game fan, especially murder mystery games, which is basically reasoning research with better snacks. 🕵️
 
 Education Experience
 ======
