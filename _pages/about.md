@@ -11,7 +11,7 @@ redirect_from:
 ---
 Hi, I'm Wen! 👋
 
-Right now I'm a Member of Technical Staff at Microsoft's MAI Superintelligence Lab, working on the large-scale post-training of the MAI-Code models. I'm so excited to be building these models from the ground up, and to see them help so many developers on GitHub Copilot! 🚀
+Right now I'm a Member of Technical Staff at Microsoft's MAI Superintelligence Lab, working on the large-scale post-training of the MAI-Code models. I'm one of the main drivers behind the post-training of MAI-Code-2.1, our latest model, which ranks 6th on the Artificial Analysis Coding Index. I'm so excited to be building these models from the ground up, and to see them help so many developers on GitHub Copilot! 🚀
 
 It's been a fun road to get here. I started with text summarization: during my Ph.D. at UBC, advised by Prof. Giuseppe Carenini, I studied how discourse structure can help neural summarizers, and later brought summarization into production at Microsoft Azure, where I got to see how research turns into products people actually use. From there I moved into efficiency, working on KV cache compression (PyramidKV, HeadKV, R-KV) so LLMs can run with far less memory. Then I started working on LLM post-training, where I got hands-on experience running large-scale training of models that excel at coding.
 
@@ -45,6 +45,8 @@ Organizer: Newsumm at EMNLP 2023/2025
 
 News
 ======
+
+- __Dec 2026__: MAI-Code-2.1 is out! 🚀 It ranks 6th on the Artificial Analysis Coding Index, on par with GPT-6.2 Astra at 1/10th the cost. I was one of the main drivers of its post-training, from data mixture design to OPD and RL. [[Tweet]](https://x.com/wendyxiao06091/status/2131225086443294843)
 
 - __Feb 2026__: Joined the MAI Superintelligence Lab at Microsoft as a Member of Technical Staff.
 
